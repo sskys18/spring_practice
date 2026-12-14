@@ -4,7 +4,7 @@ A Spring Boot study project organized under the `spring/` directory. The code mo
 
 ## Requirements and configuration
 
-The Gradle build targets Java 11 and Spring Boot 2.7.17. The application uses MySQL, so configure a local MySQL datasource in `spring/src/main/resources/application.yml` before starting it. The checked-in configuration points to a database named `study` on localhost; provide local credentials and do not commit passwords.
+The Gradle build targets Java 11 and Spring Boot 2.7.17. The default MySQL database is `study` on localhost. Set `SPRING_DATASOURCE_USERNAME` and `SPRING_DATASOURCE_PASSWORD` in your local run environment before starting the application. Supply the password through your secret manager or IDE, not a tracked file.
 
 ## Run locally
 
